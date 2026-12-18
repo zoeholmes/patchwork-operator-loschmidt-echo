@@ -7,6 +7,7 @@ authors:
     given-names: Zoë
     affiliation: EPFL
 date-released: 2026-12-18
+doi: "10.5281/zenodo.25396254"
 url: "https://github.com/zoeholmes/patchwork-operator-loschmidt-echo"
 preferred-citation:
   type: report
@@ -16,6 +17,7 @@ preferred-citation:
       given-names: Zoë
       affiliation: EPFL
   year: 2026
+  doi: "10.5281/zenodo.25396254"
   month: 12
   institution:
     name: EPFL
