@@ -1,0 +1,32 @@
+{
+  "title": "Sewing a Loschmidt echo - a statevector patchwork simulation",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [
+    {
+      "name": "Holmes, Zoë",
+      "affiliation": "EPFL"
+    }
+  ],
+  "description": "An operator can be too large to simulate as a whole, yet its observable consequences may remain predictable by sewing together smaller simulations on overlapping patches. This note applies this idea to the operator Loschmidt echo of the 56-qubit heavy-hex experiment of Barron et al. We simulate a large core patch and overlapping outer patches exactly with statevectors, and sew together their distributions of probe hit counts by conditioning on the counts of the probes they share. With a 28-qubit core, the reconstruction agrees with the cluster expansion of Wuttig et al. to within 0.004 at every scattering strength.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "operator Loschmidt echo",
+    "quantum simulation",
+    "statevector simulation",
+    "patchwork",
+    "quantum advantage tracker"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2607.25998",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.06180",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

@@ -23,3 +23,13 @@ See [`data/README.md`](data/README.md). The data cover all five scattering stren
 ## Citation
 
 Zoë Holmes, *Sewing a Loschmidt echo - a statevector patchwork simulation*, note (2026), https://github.com/zoeholmes/patchwork-operator-loschmidt-echo.
+
+```bibtex
+@misc{holmes2026sewing,
+  author       = {Holmes, Zo{\"e}},
+  title        = {Sewing a {L}oschmidt echo - a statevector patchwork simulation},
+  year         = {2026},
+  howpublished = {Note},
+  url          = {https://github.com/zoeholmes/patchwork-operator-loschmidt-echo}
+}
+```

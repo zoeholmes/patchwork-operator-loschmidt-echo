@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this note or its data, please cite it as below."
+title: "Sewing a Loschmidt echo - a statevector patchwork simulation"
+type: dataset
+authors:
+  - family-names: Holmes
+    given-names: Zoë
+    affiliation: EPFL
+date-released: 2026-12-18
+url: "https://github.com/zoeholmes/patchwork-operator-loschmidt-echo"
+preferred-citation:
+  type: report
+  title: "Sewing a Loschmidt echo - a statevector patchwork simulation"
+  authors:
+    - family-names: Holmes
+      given-names: Zoë
+      affiliation: EPFL
+  year: 2026
+  month: 12
+  institution:
+    name: EPFL
+  url: "https://zoeholmes.github.io/patchwork-operator-loschmidt-echo/"
