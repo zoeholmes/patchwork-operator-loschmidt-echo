@@ -10,7 +10,7 @@ This repository holds the note *Sewing a Loschmidt echo - a statevector patchwor
 
 The tracker instance [`operator_loschmidt_echo_56x1488`](https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/tree/main/data/observable-estimations/circuit-models/operator_loschmidt_echo) is the circuit at L = 6, δ = 0.3 and α = 0.15, which is η/π = 9/40 in the note.
 
-**Submitted value: 0.1692**, from a 28-qubit core and four outer patches of 21, 21, 21 and 25 qubits, all simulated on the EPFL SCITAS Jed cluster.
+**Submitted value: 0.1692**, from a 28-qubit core and four outer patches of 21, 21, 21 and 25 qubits, all simulated on the EPFL SCITAS Jed cluster. The run would also fit on a laptop: the largest patch needs two 28-qubit double-precision statevectors, about 8 GiB.
 
 As supporting data, the same outer patches with a 24-qubit core give 0.1717. That core ran on a laptop.
 
