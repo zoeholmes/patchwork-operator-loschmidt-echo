@@ -14,7 +14,7 @@ The tracker instance [`operator_loschmidt_echo_56x1488`](https://github.com/quan
 
 As supporting data, the same outer patches with a 24-qubit core give 0.1717. That core ran on a laptop.
 
-The values carry no certified error bars. The note (Section 4 and Appendix B) describes the convergence checks.
+The values carry no certified error bars. The note (Section 4 and Appendix A) describes the convergence checks.
 
 ## Data
 
